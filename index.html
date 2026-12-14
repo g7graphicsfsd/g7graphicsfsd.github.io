@@ -5,42 +5,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Talha Shah Hashmi - Graphic Designer</title>
   <style>
-    body { margin: 0; font-family: Arial; background: linear-gradient(180deg, #0b1d3a, #14315f); color: white; text-align: center; }
-    .top { padding: 50px 20px 20px; }
-    .top h1 { margin: 0; font-size: 40px; color: #ffd166; }
-    .top p { margin: 10px 0 0; font-size: 20px; color: #cfe3ff; }
-    .boxes { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 30px 15px; }
-    .box { width: 280px; border-radius: 16px; overflow: hidden; text-decoration: none; color: white; box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
-    .box img { width: 100%; height: 300px; object-fit: cover; display: block; }
-    .box h2 { margin: 0; padding: 18px 10px; font-size: 24px; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #0b1d3a; color: white; text-align: center; }
+    .hero { padding: 50px 20px 40px; background: linear-gradient(160deg, #0b1d3a 0%, #1b3b73 100%); }
+    .logo { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #ffd166; background: white; }
+    .hero h1 { margin: 20px 0 5px; font-size: 38px; color: #ffd166; letter-spacing: 1px; }
+    .hero .role { font-size: 20px; color: #cfe3ff; margin: 0; }
+    .hero .line { width: 80px; height: 4px; background: #ffd166; margin: 18px auto; border-radius: 2px; }
+    .hero .about { max-width: 560px; margin: 0 auto 25px; font-size: 18px; line-height: 1.7; color: #e6efff; }
+    .btn { display: inline-block; margin: 5px; padding: 13px 30px; border-radius: 30px; text-decoration: none; font-size: 18px; font-weight: bold; }
+    .wa { background: #25d366; color: white; }
+    .view { background: transparent; color: #ffd166; border: 2px solid #ffd166; }
+    .stats { display: flex; justify-content: center; gap: 15px; padding: 25px 15px; background: #08152b; flex-wrap: wrap; }
+    .stat { min-width: 130px; padding: 14px; border-radius: 14px; background: #12305c; }
+    .stat b { display: block; font-size: 30px; color: #ffd166; }
+    .stat span { font-size: 15px; color: #cfe3ff; }
+    h2.title { margin: 40px 0 10px; font-size: 28px; color: #ffd166; }
+    .boxes { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; padding: 20px 15px 40px; }
+    .box { width: 270px; padding: 35px 20px; border-radius: 20px; text-decoration: none; color: white; box-shadow: 0 8px 22px rgba(0,0,0,0.45); }
+    .box .icon { font-size: 60px; }
+    .box h3 { margin: 15px 0 5px; font-size: 24px; }
+    .box p { margin: 0; font-size: 16px; opacity: 0.95; }
     .green { background: linear-gradient(135deg, #11998e, #38ef7d); }
     .purple { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
     .orange { background: linear-gradient(135deg, #f12711, #f5af19); }
-    .contact { padding: 20px 20px 50px; }
-    .contact a { background-color: #25d366; color: white; padding: 14px 30px; text-decoration: none; border-radius: 30px; font-size: 20px; }
+    .footer { padding: 30px 20px 45px; background: #08152b; color: #9db6e0; font-size: 15px; }
   </style>
 </head>
 <body>
-  <div class="top">
+  <div class="hero">
+    <img class="logo" src="logo.png" onerror="this.style.display='none'">
     <h1>Talha Shah Hashmi</h1>
-    <p>Graphic Designer</p>
+    <p class="role">Professional Graphic Designer</p>
+    <div class="line"></div>
+    <p class="about">Mehfil, Jumma Khutba and business posters, designed with care and delivered on time. Your idea, my design.</p>
+    <a class="btn wa" href="https://wa.me/923056753897">WhatsApp Me</a>
+    <a class="btn view" href="#work">View My Work</a>
   </div>
+
+  <div class="stats">
+    <div class="stat"><b>199+</b><span>Designs</span></div>
+    <div class="stat"><b>3</b><span>Categories</span></div>
+    <div class="stat"><b>100%</b><span>Custom Work</span></div>
+  </div>
+
+  <h2 class="title" id="work">My Work</h2>
   <div class="boxes">
     <a class="box green" href="juma.html">
-      <img src="jumadesigns/j (1).jpg">
-      <h2>Juma Designs</h2>
+      <div class="icon">🕌</div>
+      <h3>Juma Designs</h3>
+      <p>48 Khutba posters</p>
     </a>
     <a class="box purple" href="mehfil.html">
-      <img src="mehfildesigns/m (1).jpg">
-      <h2>Mehfil Designs</h2>
+      <div class="icon">🌙</div>
+      <h3>Mehfil Designs</h3>
+      <p>64 Mehfil posters</p>
     </a>
     <a class="box orange" href="business.html">
-      <img src="businessdesigns/b (1).jpg">
-      <h2>Business Designs</h2>
+      <div class="icon">💼</div>
+      <h3>Business Designs</h3>
+      <p>87 Business posters</p>
     </a>
   </div>
-  <div class="contact">
-    <a href="https://wa.me/923056753897">WhatsApp Me</a>
+
+  <div class="footer">
+    Talha Shah Hashmi &nbsp;|&nbsp; Graphic Designer &nbsp;|&nbsp; Order on WhatsApp
   </div>
 </body>
 </html>
