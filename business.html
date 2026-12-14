@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Designs - Talha Shah Hashmi</title>
+  <style>
+    body { margin: 0; font-family: Arial; background: linear-gradient(180deg, #0b1d3a, #14315f); color: white; text-align: center; }
+    .top { padding: 30px 20px 10px; }
+    .top h1 { margin: 0; font-size: 34px; color: #ffd166; }
+    .back { display: inline-block; margin-top: 15px; background: #f5af19; color: #0b1d3a; padding: 10px 24px; border-radius: 25px; text-decoration: none; font-weight: bold; }
+    .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 25px 15px; }
+    .gallery img { width: 100%; max-width: 280px; border-radius: 12px; box-shadow: 0 6px 16px rgba(0,0,0,0.4); }
+    .contact { padding: 10px 20px 50px; }
+    .contact a { background-color: #25d366; color: white; padding: 14px 30px; text-decoration: none; border-radius: 30px; font-size: 20px; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <h1>Business Designs</h1>
+    <a class="back" href="index.html">Home</a>
+  </div>
+  <div class="gallery" id="g"></div>
+  <div class="contact">
+    <a href="https://wa.me/923056753897">WhatsApp Me</a>
+  </div>
+  <script>
+    var folder = "businessdesigns";
+    var letter = "b";
+    var total = 87;
+    var g = document.getElementById("g");
+    for (var i = 1; i <= total; i++) {
+      var link = document.createElement("a");
+      var img = document.createElement("img");
+      var path = encodeURI(folder + "/" + letter + " (" + i + ").jpg");
+      img.src = path;
+      img.loading = "lazy";
+      link.href = path;
+      link.appendChild(img);
+      g.appendChild(link);
+    }
+  </script>
+</body>
+</html>
