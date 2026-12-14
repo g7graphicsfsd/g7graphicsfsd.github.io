@@ -7,15 +7,14 @@
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: Arial, sans-serif; background: #0b1d3a; color: white; text-align: center; }
-    .hero { padding: 50px 20px 40px; background: linear-gradient(160deg, #0b1d3a 0%, #1b3b73 100%); }
-    .logo { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #ffd166; background: white; }
-    .hero h1 { margin: 20px 0 5px; font-size: 38px; color: #ffd166; letter-spacing: 1px; }
-    .hero .role { font-size: 20px; color: #cfe3ff; margin: 0; }
-    .hero .line { width: 80px; height: 4px; background: #ffd166; margin: 18px auto; border-radius: 2px; }
-    .hero .about { max-width: 560px; margin: 0 auto 25px; font-size: 18px; line-height: 1.7; color: #e6efff; }
-    .btn { display: inline-block; margin: 5px; padding: 13px 30px; border-radius: 30px; text-decoration: none; font-size: 18px; font-weight: bold; }
+    .hero { padding: 55px 20px 45px; background: radial-gradient(circle at top, #2a5298 0%, #0b1d3a 70%); }
+    .logo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 4px solid #ffd166; background: white; box-shadow: 0 0 25px rgba(255,209,102,0.6); }
+    .name { margin: 22px 0 8px; font-size: 46px; font-weight: bold; letter-spacing: 2px; background: linear-gradient(90deg, #ffd166, #fff3c4, #ffd166); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .tag { font-size: 18px; letter-spacing: 5px; color: #9fd0ff; margin: 0; text-transform: uppercase; }
+    .card { max-width: 560px; margin: 28px auto 25px; padding: 22px 25px; border-radius: 20px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.25); font-size: 18px; line-height: 1.8; color: #eaf3ff; }
+    .btn { display: inline-block; margin: 6px; padding: 13px 30px; border-radius: 30px; text-decoration: none; font-size: 18px; font-weight: bold; }
     .wa { background: #25d366; color: white; }
-    .view { background: transparent; color: #ffd166; border: 2px solid #ffd166; }
+    .view { color: #ffd166; border: 2px solid #ffd166; }
     .stats { display: flex; justify-content: center; gap: 15px; padding: 25px 15px; background: #08152b; flex-wrap: wrap; }
     .stat { min-width: 130px; padding: 14px; border-radius: 14px; background: #12305c; }
     .stat b { display: block; font-size: 30px; color: #ffd166; }
@@ -25,7 +24,7 @@
     .box { width: 270px; padding: 35px 20px; border-radius: 20px; text-decoration: none; color: white; box-shadow: 0 8px 22px rgba(0,0,0,0.45); }
     .box .icon { font-size: 60px; }
     .box h3 { margin: 15px 0 5px; font-size: 24px; }
-    .box p { margin: 0; font-size: 16px; opacity: 0.95; }
+    .box p { margin: 0; font-size: 16px; }
     .green { background: linear-gradient(135deg, #11998e, #38ef7d); }
     .purple { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
     .orange { background: linear-gradient(135deg, #f12711, #f5af19); }
@@ -35,10 +34,11 @@
 <body>
   <div class="hero">
     <img class="logo" src="logo.png" onerror="this.style.display='none'">
-    <h1>Talha Shah Hashmi</h1>
-    <p class="role">Professional Graphic Designer</p>
-    <div class="line"></div>
-    <p class="about">Mehfil, Jumma Khutba and business posters, designed with care and delivered on time. Your idea, my design.</p>
+    <div class="name">Talha Shah Hashmi</div>
+    <p class="tag">Graphic Designer</p>
+    <div class="card">
+      Mehfil, Jumma Khutba and business posters, designed with care and delivered on time. Your idea, my design.
+    </div>
     <a class="btn wa" href="https://wa.me/923056753897">WhatsApp Me</a>
     <a class="btn view" href="#work">View My Work</a>
   </div>
